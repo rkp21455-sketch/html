@@ -1,0 +1,35 @@
+<html>
+    <head>
+        <style>
+        h1{
+            height:200px;
+            width:200px;
+            text-align:center;
+           /* line-height:200px; */
+            background:green;
+        }
+        </style>
+    </head>
+    <body>
+        <h1 id="h">Hello Everyone Wlc to Techpile</h1>
+        <button onclick="demo()">Click Me</button>
+        <script>
+            function demo()
+            {
+            var x=confirm("Are you Sure want to set style on h1");
+           //alert("x")
+            var y=document.getElementById("h")
+            if(x==true)
+        {
+ y.style.background="red"  
+y.style.color="white"
+ y.style.transform="rotate(280deg)"
+ y.style.transition="all 1s"
+ y.style.margin="100px auto"
+
+        }
+    }
+        
+        </script>
+    </body>
+</html>
